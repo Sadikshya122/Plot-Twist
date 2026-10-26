@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop - Plot Twist</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">PLOT <span>TWIST</span></a>
+
+      <div class="nav">
+        <a href="index.html" class="">Home</a>
+        <a href="shop.html" class="current">Shop</a>
+        <a href="about.html" class="">About Us</a>
+      </div>
+
+      <div class="header-right">
+        <form id="search-form">
+          <input type="text" id="search-input" class="search-box" placeholder="Search books...">
+        </form>
+        <a href="cart.html" class="cart-link">Cart <span id="cart-count">0</span></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="container">
+    <p class="breadcrumb"><a href="index.html">Home</a> / <a href="shop.html">Shop</a> / Books</p>
+
+    <div class="shop-layout">
+      <div class="filter-box">
+        <h3>Filter By</h3>
+
+        <p class="filter-title">CATEGORY</p>
+        <button class="category-btn active" data-category="All" onclick="chooseCategory(this)">All Books</button>
+        <button class="category-btn" data-category="Fiction" onclick="chooseCategory(this)">Fiction</button>
+        <button class="category-btn" data-category="Mystery & Thriller" onclick="chooseCategory(this)">Mystery &amp; Thriller</button>
+        <button class="category-btn" data-category="Romance" onclick="chooseCategory(this)">Romance</button>
+        <button class="category-btn" data-category="Fantasy" onclick="chooseCategory(this)">Fantasy</button>
+        <button class="category-btn" data-category="Science Fiction" onclick="chooseCategory(this)">Science Fiction</button>
+        <button class="category-btn" data-category="Nonfiction" onclick="chooseCategory(this)">Nonfiction</button>
+        <button class="category-btn" data-category="Biography" onclick="chooseCategory(this)">Biography</button>
+
+        <p class="filter-title">MAX PRICE: $<span id="price-label">30</span></p>
+        <input type="range" id="price-range" min="10" max="30" value="30" oninput="showBooks()">
+      </div>
+
+      <div class="shop-main">
+        <div class="shop-top">
+          <div>
+            <h2>Books</h2>
+            <p id="book-count"></p>
+          </div>
+          <select id="sort-select" onchange="showBooks()">
+            <option value="relevance">Sort: Relevance</option>
+            <option value="low">Price: Low to High</option>
+            <option value="high">Price: High to Low</option>
+          </select>
+        </div>
+
+        <div class="book-grid" id="book-grid"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <div class="logo">PLOT TWIST</div>
+    <div class="footer-links">
+      <a href="about.html">About Us</a>
+      <a href="about.html#contact">Contact</a>
+      <a href="shop.html">Shop</a>
+      <a href="cart.html">Cart</a>
+    </div>
+    <p>&copy; 2026 Plot Twist. All rights reserved.</p>
+  </div>
+
+  <div id="message-box"></div>
+  <script src="script.js"></script>
+</body>
+</html>
