@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us - Plot Twist</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">PLOT <span>TWIST</span></a>
+
+      <div class="nav">
+        <a href="index.html" class="">Home</a>
+        <a href="shop.html" class="">Shop</a>
+        <a href="about.html" class="current">About Us</a>
+      </div>
+
+      <div class="header-right">
+        <form id="search-form">
+          <input type="text" id="search-input" class="search-box" placeholder="Search books...">
+        </form>
+        <a href="cart.html" class="cart-link">Cart <span id="cart-count">0</span></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="about-section">
+      <h2>About Plot Twist</h2>
+      <p>Plot Twist is an online bookstore that makes finding and buying books easy, fun, and engaging. The name combines our love of stories with the thrill of discovering a great book.</p>
+      <p>We have books for every kind of reader, from children's stories to adult fiction and nonfiction, plus reading accessories and creative supplies.</p>
+    </div>
+
+    <div class="about-section">
+      <h2>What We Offer</h2>
+      <div class="info-cards">
+        <div class="info-card pink"><b>Books</b><br>Fiction, Mystery &amp; Thriller, Romance, Fantasy, Science Fiction, Young Adult, Nonfiction, Biography and Children's Books.</div>
+        <div class="info-card purple"><b>Reading Accessories</b><br>Bookmarks, pens, pencils, journals and tote bags.</div>
+        <div class="info-card green"><b>Arts and Crafts</b><br>Art supplies, craft supplies, coloring products and creative stationery.</div>
+      </div>
+    </div>
+
+    <div class="about-section">
+      <h2>Who We Serve</h2>
+      <p>Plot Twist is for all readers: families, students, book lovers and creative customers. Parents can find books for kids and teens, and students can find education and nonfiction titles.</p>
+    </div>
+
+    <div class="about-section" id="contact">
+      <h2>Contact Us</h2>
+      <div class="contact-layout">
+        <div class="contact-details">
+          <p><b>Email</b><br>hello@plottwist.com</p>
+          <p><b>Phone</b><br>(555) 123-4567</p>
+          <p><b>Hours</b><br>Monday to Friday, 9 AM to 5 PM</p>
+          <p><b>Shipping</b><br>Free on orders over $35</p>
+        </div>
+
+        <form class="contact-form" id="contact-form">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name">
+            <div class="error-text" id="name-error"></div>
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="text" id="email">
+            <div class="error-text" id="email-error"></div>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" rows="4"></textarea>
+            <div class="error-text" id="message-error"></div>
+          </div>
+          <button type="submit" class="btn">Send Message</button>
+          <p class="success-text" id="form-success"></p>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <div class="logo">PLOT TWIST</div>
+    <div class="footer-links">
+      <a href="about.html">About Us</a>
+      <a href="about.html#contact">Contact</a>
+      <a href="shop.html">Shop</a>
+      <a href="cart.html">Cart</a>
+    </div>
+    <p>&copy; 2026 Plot Twist. All rights reserved.</p>
+  </div>
+
+  <div id="message-box"></div>
+  <script src="script.js"></script>
+</body>
+</html>

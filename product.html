@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product - Plot Twist</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">PLOT <span>TWIST</span></a>
+
+      <div class="nav">
+        <a href="index.html" class="">Home</a>
+        <a href="shop.html" class="current">Shop</a>
+        <a href="about.html" class="">About Us</a>
+      </div>
+
+      <div class="header-right">
+        <form id="search-form">
+          <input type="text" id="search-input" class="search-box" placeholder="Search books...">
+        </form>
+        <a href="cart.html" class="cart-link">Cart <span id="cart-count">0</span></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="container">
+    <p class="breadcrumb"><a href="index.html">Home</a> / <a href="shop.html">Shop</a> / <span id="product-crumb"></span></p>
+
+    <div class="product-layout">
+      <div class="product-image">
+        <img id="product-image" src="images/midnight-library.svg" alt="Book cover">
+      </div>
+
+      <div class="product-details">
+        <span class="tag" id="product-category"></span>
+        <h1 id="product-title"></h1>
+        <p id="product-author"></p>
+        <p><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span> <span id="product-rating"></span></p>
+        <p class="product-price" id="product-price"></p>
+        <p class="in-stock">In Stock - Ships in 1-2 business days</p>
+
+        <h3>About This Book</h3>
+        <p id="product-description"></p>
+
+        <div class="info-box">
+          <div><span>Publisher</span><b id="product-publisher"></b></div>
+          <div><span>Publication Date</span><b id="product-date"></b></div>
+          <div><span>Pages</span><b id="product-pages"></b></div>
+          <div><span>Format</span><b id="product-format"></b></div>
+          <div><span>ISBN</span><b id="product-isbn"></b></div>
+        </div>
+
+        <div class="buy-row">
+          <div class="qty-box">
+            <button class="qty-btn" onclick="changeProductQty(-1)">-</button>
+            <span id="product-qty">1</span>
+            <button class="qty-btn" onclick="changeProductQty(1)">+</button>
+          </div>
+          <button class="btn btn-full" onclick="addFromProductPage()">Add to Cart</button>
+        </div>
+
+        <button class="btn btn-outline btn-full" id="save-btn" onclick="toggleSave()">Save Item</button>
+        <p class="small-note">Free shipping on orders over $35</p>
+      </div>
+    </div>
+
+    <h2>Customers Also Viewed</h2>
+    <div class="book-grid" id="related-books"></div>
+  </div>
+
+  <div class="footer">
+    <div class="logo">PLOT TWIST</div>
+    <div class="footer-links">
+      <a href="about.html">About Us</a>
+      <a href="about.html#contact">Contact</a>
+      <a href="shop.html">Shop</a>
+      <a href="cart.html">Cart</a>
+    </div>
+    <p>&copy; 2026 Plot Twist. All rights reserved.</p>
+  </div>
+
+  <div id="message-box"></div>
+  <script src="script.js"></script>
+</body>
+</html>
